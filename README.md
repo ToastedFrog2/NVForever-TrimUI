@@ -97,4 +97,4 @@ The engine is GPL-3.0-or-later; bundled third-party components retain their own 
 
 ## Support
 
-If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
+❤️ If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
